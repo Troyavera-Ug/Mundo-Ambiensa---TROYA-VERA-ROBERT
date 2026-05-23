@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Mundo Ambiensa</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>MUNDO AMBIENSA</h1>
+      <p>Gestor Inmobiliario</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <section class="formulario">
+      <h2>Contáctanos</h2>
+      <p class="sub">Escríbenos y te asesoramos</p>
+
+      <form id="formularioContacto">
+        <input type="text" id="nombre" placeholder="Ingrese su nombre" />
+        <input type="email" id="correo" placeholder="Ingrese su correo" />
+        <textarea id="mensaje" placeholder="Escriba su mensaje"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="mensajeValidacion"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 <span>Mundo Ambiensa</span> | Gestor Inmobiliario</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

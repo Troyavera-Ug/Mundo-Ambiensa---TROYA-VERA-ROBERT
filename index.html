@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mundo Ambiensa - Gestor Inmobiliario</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/normalize.css">
+  </head>
+  <body>
+    <header>
+      <h1>MUNDO AMBIENSA</h1>
+      <p>Gestor Inmobiliario</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="contenido-hero">
+        <h2>Tu Hogar Ideal te Está Esperando</h2>
+        <p>Casas modernas con la mejor ubicación y financiamiento</p>
+        <button onclick="cambiarTema()">Cambiar Tema</button>
+      </div>
+    </section>
+
+    <section class="info">
+      <article>
+        <h2>¿Por qué elegirnos?</h2>
+        <p>
+          Somos una agencia inmobiliaria con años de experiencia ayudando a
+          familias a encontrar la casa de sus sueños con asesoría personalizada
+          y procesos transparentes.
+        </p>
+      </article>
+
+      <article>
+        <h2>Financiamiento Flexible</h2>
+        <p>
+          Contamos con convenios bancarios y opciones de crédito hipotecario
+          adaptadas a tu capacidad de pago para que estrenes tu hogar sin
+          complicaciones.
+        </p>
+      </article>
+    </section>
+
+    <section class="galeria">
+      <h2>Nuestras Propiedades</h2>
+      <p class="subtitulo">Encuentra la casa perfecta para tu familia</p>
+
+      <div class="slider">
+        <img id="imagenSlider" src="img/Casa-1-1p.jpg" alt="Casa moderna" />
+        <p id="sliderEtiqueta" class="slider-etiqueta">
+          Villa Victoria | Casa de 1 Planta
+        </p>
+      </div>
+
+      <div class="botones">
+        <button onclick="anteriorImagen()">⟨</button>
+        <button onclick="siguienteImagen()">⟩</button>
+      </div>
+
+      <div class="slider-dots" id="sliderDots"></div>
+
+      <div style="margin-top: 28px">
+        <button onclick="location.href = 'contacto.html'">
+          Cotiza esta propiedad
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 <span>Mundo Ambiensa</span> | Gestor Inmobiliario</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
